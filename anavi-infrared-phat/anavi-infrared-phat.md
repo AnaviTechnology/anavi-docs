@@ -6,7 +6,7 @@
 
 # DISCLAIMER
 
-Raspberry Pi and the Raspberry Pi logo are registered trademarks of the Raspberry Pi Foundation. ANAVI, the ANAVI logo and combinations thereof, are registered trademarks of Leon Anavi. Other product names may be trademarks of others and the rights belong to their respective owners.
+Raspberry Pi and the Raspberry Pi logo are registered trademarks of the Raspberry Pi Foundation. ANAVI, the ANAVI logo and combinations thereof are registered trademarks of Leon Anavi. Other product names may be trademarks of others and the rights belong to their respective owners.
 
 The information in this document is provided in connection with Anavi products. No license, express or implied
 or otherwise, to any intellectual property right is granted by this document or in connection with the sale of Anavi products.
@@ -20,7 +20,7 @@ The software examples are released under MIT and the rest of the software is ava
 
 It is possible that the pictures in this manual differ from the latest revision of the board.
 
-The product described in this document is subject to continuous development and improvements. All particulars of the product and its use contained in this document are given by Anavi in good faith. However all warranties implied or expressed including but not limited to implied warranties of merchantability or fitness for purpose are excluded. This document is intended only to assist the reader in the use of the product. Anavi shall not be liable for any loss or damage arising from the use of any information in this document or any error or omission in such information or any incorrect use of the product.
+The product described in this document is subject to continuous development and improvements. All particulars of the product and its use contained in this document are given by Anavi in good faith. However, all warranties implied or expressed including but not limited to implied warranties of merchantability or fitness for purpose are excluded. This document is intended only to assist the reader in the use of the product. Anavi shall not be liable for any loss or damage arising from the use of any information in this document or any error or omission in such information or any incorrect use of the product.
 
 This evaluation board/kit is intended for use for engineering development, demonstration, or evaluation purposes only and is not considered by Anavi to be a finished end-product fit for general consumer use. People handling the product must have electronics training and observe good engineering practice standards. As such, the goods being provided are not intended to be complete in terms of required design-, marketing-, and/or manufacturing-related protective considerations, including product safety and environmental measures typically found in end products that incorporate such semiconductor components or circuit boards.
 
@@ -36,7 +36,7 @@ ANAVI Infrared pHAT is an open source hardware Raspberry Pi add-on board with IR
 
 ANAVI Infrared pHAT is designed with the free and open source electronics design automation suite [KiCAD](http://kicad.org/). No soldering is required. You can assemble ANAVI Infrared pHAT to your Raspberry Pi with your bare hands.
 
-Anavi is fully compatible with the Raspbian GNU/Linux distribution and open source sample applications are provided.
+ANAVI Infrared pHAT is fully compatible with the Raspberry Pi OS and open source sample applications are provided.
 
 ## Features
 
@@ -51,7 +51,8 @@ ANAVI Infrared pHAT Raspberry Pi HAT includes:
 ANAVI Infrared pHAT is compatible with the following Raspberry Pi versions and models:
 
 * [Raspberry Pi 5](https://www.raspberrypi.com/products/raspberry-pi-5/)
-* [Raspberry Pi 400](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/)
+* [Raspberry Pi 500](https://www.raspberrypi.com/products/raspberry-pi-500/)
+* [Raspberry Pi 400](https://www.raspberrypi.com/products/raspberry-pi-400/)
 * [Raspberry Pi 4 Model B](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/)
 * [Raspberry Pi 3 Model A+](https://www.raspberrypi.com/products/raspberry-pi-3-model-a-plus/)
 * [Raspberry Pi 3 Model B+](https://www.raspberrypi.com/products/raspberry-pi-3-model-b-plus/)
@@ -63,7 +64,7 @@ ANAVI Infrared pHAT is compatible with the following Raspberry Pi versions and m
 * [Raspberry Pi Model B+](https://www.raspberrypi.com/products/raspberry-pi-1-model-b-plus/)
 * [Raspberry Pi Model A+](https://www.raspberrypi.com/products/raspberry-pi-1-model-a-plus/)
 
-ANAVI Infrared pHAT is **NOT** compatible with the earlier 26-pin models of Raspberry Pi 1 Model B & A's.
+ANAVI Infrared pHAT is **NOT** compatible with the earlier 26-pin models of Raspberry Pi 1 Model B & A.
 
 ## Target Market
 
@@ -81,17 +82,17 @@ ANAVI Infrared pHAT is shipped in a protective antistatic bag. The HAT as well a
 
 ## Requirements
 
-In order to setup ANAVI Infrared pHAT the following items are required:
+In order to set up ANAVI Infrared pHAT the following items are required:
 
 * Compatible Raspberry Pi
 * microSD card with compatible image
 * USB power supply
 
-Additionally you may attach USB mouse, keyboard, HDMI monitor or addition peripheral devices to your Raspberry Pi. It is recommended to use 2.5A (2500mA) power supply.
+Additionally you may attach USB mouse, keyboard, HDMI monitor or additional peripheral devices to your Raspberry Pi. It is recommended to use a 2.5A (2500mA) power supply.
 
 ## Supported Peripherals
 
-ANAVI Infrared pHAT Raspberry Pi HAT has an infrared receiver and an infrared transmitter. Up to 3 I2C sensors can be also easily attached to the pHAT.
+ANAVI Infrared pHAT Raspberry Pi HAT has an infrared receiver and an infrared transmitter. Up to 3 I2C sensors can also be easily attached to the pHAT.
 
 ### Sensors
 
@@ -105,7 +106,7 @@ You may also attach any other I2C sensors but you will have to take care of thei
 
 #### Temperature Sensor
 
-The official temperature sensor for ANAVI Infrared pHAT is BMP180. This is I2C sensor capable of measuring both temperature and barometric pressure.
+The official temperature sensor for ANAVI Infrared pHAT is BMP180. This is an I2C sensor capable of measuring both temperature and barometric pressure.
 
 Using 4 Dupont jumper wires connect BMP180 to one of the 3 I2C slots on ANAVI Infrared pHAT as follows:
 
@@ -118,7 +119,7 @@ Using 4 Dupont jumper wires connect BMP180 to one of the 3 I2C slots on ANAVI In
 
 #### Humidity Sensor
 
-The official humidity temperature for ANAVI Infrared pHAT is HTU21 (SHT21). This is I2C sensor capable of measuring both humidity and temperature.
+The official humidity sensor for ANAVI Infrared pHAT is HTU21 (SHT21). This is an I2C sensor capable of measuring both humidity and temperature.
 
 Using 4 Dupont jumper wires connect HTU21 to one of the 3 I2C slots on ANAVI Infrared pHAT as follows:
 
@@ -146,16 +147,16 @@ Using 4 Dupont jumper wires connect BH1750 to one of the 3 I2C slots on ANAVI In
 
 You can assemble ANAVI Infrared pHAT and mount it on your Raspberry Pi with your bare hands following the steps below:
 
-* Ensure that you Raspberry Pi is compatible with ANAVI Infrared pHAT.
+* Ensure that your Raspberry Pi is compatible with ANAVI Infrared pHAT.
 * Power off your Raspberry Pi.
-* Gently mount ANAVI Infrared pHAT on the 40 pin header of your Raspberry Pi.
+* Gently mount ANAVI Infrared pHAT on the 40-pin header of your Raspberry Pi.
 * Add sensors to your ANAVI Infrared pHAT.
 * Optionally, you may also mount two or four brass M2.5 standoffs to keep your Pi HAT snug on your Raspberry Pi while also keeping the two boards separated.
 * That's all, now you are ready to go!
 
 ## Powering ANAVI Infrared pHAT
 
-ANAVI Infrared pHAT is Raspberry Pi HAT therefore it is powered through Raspberry Pi. It is recommended to use the [official Raspberry Pi Power Supply](https://www.raspberrypi.org/products/universal-power-supply/) or another 2.5A USB power supply from reputable retailer.
+ANAVI Infrared pHAT is a Raspberry Pi HAT, therefore it is powered through the Raspberry Pi. It is recommended to use the [official Raspberry Pi Power Supply](https://www.raspberrypi.org/products/universal-power-supply/) or another 2.5A USB power supply from a reputable retailer.
 
 ---
 
@@ -163,7 +164,7 @@ ANAVI Infrared pHAT is Raspberry Pi HAT therefore it is powered through Raspberr
 
 ## Installation
 
-In order to work correctly, ANAVI Infrared pHAT requires an up-to-date kernel, I2C to be enabled, and a few libraries to get started. After booting microSD card with **Raspberry Pi OS** (previously known as Raspbian), open a terminal and follow the steps below:
+In order to work correctly, ANAVI Infrared pHAT requires an up-to-date kernel, I2C to be enabled, and a few libraries to get started. After booting the microSD card with **Raspberry Pi OS** (previously known as Raspbian), open a terminal and follow the steps below:
 
 * Ensure your APT package list is up-to-date:
 
@@ -171,7 +172,7 @@ In order to work correctly, ANAVI Infrared pHAT requires an up-to-date kernel, I
 sudo apt update
 ```
 
-* Install additional applications, libraries and other tools needed by ANAVI Infrared pHAT
+* Install additional applications, libraries and other tools needed by ANAVI Infrared pHAT:
 
 ```
 sudo apt install -y git i2c-tools vim
@@ -179,43 +180,47 @@ sudo apt install -y git i2c-tools vim
 
 ### Enable I2C
 
-Follow the steps below to enable I2C which is required by the sensors for ANAVI Infrared pHAT
+Follow the steps below to enable I2C which is required by the sensors for ANAVI Infrared pHAT:
 
-* Open a terminal or login remotely via SSH to your Raspberry Pi and type in the following command:
+* Open a terminal or log in remotely via SSH to your Raspberry Pi and type in the following command:
 
 ```
 sudo raspi-config
 ```
 
-* Select **Interfacing Options > I2C** and enable it.
+* Select **Interface Options > I2C** and enable it.
 
 * Reboot the board.
 
 ### Serial Debugging
 
-Follow the steps below to enable serial debugging through USB to serial cable:
+Follow the steps below to enable serial debugging through a USB to serial cable:
 
-* Open a terminal or login remotely via SSH to your Raspberry Pi and type in the following command:
+* Open a terminal or log in remotely via SSH to your Raspberry Pi and type in the following command:
 
 ```
 sudo raspi-config
 ```
 
-* Select **Interfacing Options > Serial** and enable it.
+* Select **Interface Options > Serial Port** and enable it.
 
 * Reboot the board.
 
-* Plug the USB to serial cable and connect your Raspberry Pi to your PC. The **RX** line of the cable should go to **TX** line of **UART** on ANAVI Infrared pHAT. The **TX** line of the cable should go to the **RX** line of **UART** on ANAVI Infrared pHAT. The **GND** wire should go to the **GND** line of **UART** on ANAVI Infrared pHAT.
+* Plug the USB to serial cable and connect your Raspberry Pi to your PC. The **RX** line of the cable should go to the **TX** line of **UART** on ANAVI Infrared pHAT. The **TX** line of the cable should go to the **RX** line of **UART** on ANAVI Infrared pHAT. The **GND** wire should go to the **GND** line of **UART** on ANAVI Infrared pHAT.
 
-* Type in the following command on your computer if you are using GNU/Linux distribution to access ANAVI Infrared pHAT. Alternatively if your OS is Microsoft Windows use [putty](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html).
+* Type in the following command on your computer if you are using a GNU/Linux distribution to access ANAVI Infrared pHAT. Alternatively if your OS is Microsoft Windows use [putty](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html).
 
-The recommended USB to UART serial modules for ANAVI Infrared pHAT are any with CP2102 or [Olimex USB-Serial-Cable-F](https://www.olimex.com/Products/Components/Cables/USB-Serial-Cable/USB-Serial-Cable-F/). All Infrared kits include CP2102 which out of the box on GNU/Linux distributions. Drivers for MS Windows and Mac OS X are [available at silabs.com](https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers).
+```
+sudo screen /dev/ttyUSB0 115200
+```
+
+The recommended USB to UART serial modules for ANAVI Infrared pHAT are any with CP2102 or [Olimex USB-Serial-Cable-F](https://www.olimex.com/Products/Components/Cables/USB-Serial-Cable/USB-Serial-Cable-F/). All Infrared kits include CP2102 which works out of the box on GNU/Linux distributions. Drivers for MS Windows and Mac OS X are [available at silabs.com](https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers).
 
 ## Examples
 
-Sample applications written in Python and the C programming language are provided for ANAVI Infrared pHAT under MIT license in GitHub. All examples have been tested on **Raspberry Pi OS** (previously known as Raspbian).
+Sample applications written in Python and the C programming language are provided for ANAVI Infrared pHAT under the MIT license on GitHub. All examples have been tested on **Raspberry Pi OS** (previously known as Raspbian).
 
-Open a terminal and execute the follow the steps by step instructions to install all dependencies and to get the source code:
+Open a terminal and follow the step-by-step instructions to install all dependencies and to get the source code:
 
 * Install dependencies:
 
@@ -224,7 +229,7 @@ sudo apt update
 sudo apt install -y git vim libi2c-dev python3 i2c-tools
 ```
 
-* Download the examples for ANAVI Infrared pHAT
+* Download the examples for ANAVI Infrared pHAT:
 
 ```
 cd ~
@@ -244,7 +249,7 @@ Follow the steps below to use the BMP180 I2C temperature and barometric pressure
 
 * Connect the BMP180 to any I2C slot on the ANAVI Infrared pHAT using male-to-female DuPont jumper wires.
 
-*  Enter the following command and check if the sensor's address appears:
+* Enter the following command and check if the sensor's address appears:
 
 ```
 sudo i2cdetect -y 1
@@ -294,7 +299,7 @@ Follow the steps below to use the BMP180 I2C temperature and barometric pressure
 sudo i2cdetect -y 1
 ```
 
-* Type in the following commands to build and run the sample application that display temperature and barometric pressure:
+* Type in the following commands to build and run the sample application that displays temperature and barometric pressure:
 
 ```
 cd ~/anavi-examples/sensors/BMP180/c/
@@ -302,7 +307,7 @@ make
 ./BMP180
 ```
 
-* Verify that the output is similar to (the exact values depend on the atmospheric condition):
+* Verify that the output is similar to (the exact values depend on the atmospheric conditions):
 
 ```
 pi@raspberrypi:~/anavi-examples/sensors/BMP180/c $ ./BMP180
@@ -323,7 +328,7 @@ Follow the steps below to use the HTU21D I2C temperature and humidity sensor wit
 sudo i2cdetect -y 1
 ```
 
-* Type in the following commands to build and run the sample application that display temperature and humidity:
+* Type in the following commands to build and run the sample application that displays temperature and humidity:
 
 ```
 cd ~/anavi-examples/sensors/HTU21D/c/
@@ -331,13 +336,13 @@ make
 ./HTU21D
 ```
 
-* Verify that the output is similar to (the exact values depend on the atmospheric condition):
+* Verify that the output is similar to (the exact values depend on the atmospheric conditions):
 
 ```
 pi@raspberrypi:~/anavi-examples/sensors/HTU21D/c $ ./HTU21D
 HTU21D Sensor Module
 25.64C
-118.99%rh
+48.99%rh
 ```
 
 #### BH1750 Light Sensor Module
@@ -352,7 +357,7 @@ Follow the steps below to use the BH1750 I2C light sensor with ANAVI Infrared pH
 sudo i2cdetect -y 1
 ```
 
-* Type in the following commands to build and run the sample application that display luminous emittance:
+* Type in the following commands to build and run the sample application that displays luminous emittance:
 
 ```
 cd ~/anavi-examples/sensors/BH1750/c/
@@ -360,7 +365,7 @@ make
 ./BH1750
 ```
 
-* Verify that the output is similar to (the exact values depend on the atmospheric condition):
+* Verify that the output is similar to (the exact values depend on the atmospheric conditions):
 
 ```
 pi@raspberrypi:~/anavi-examples/sensors/BH1750/c $ ./BH1750
@@ -370,13 +375,13 @@ Light: 418 Lux
 
 ## Infrared and LIRC
 
-ANAVI Infrared pHAT has built-in infrared receiver and transmitter. [LIRC](http://www.lirc.org/) (Linux Infrared Remote Control) is popular open source application for sending and receiving data over infrared on GNU/Linux distributions. This chapter provides guidelines how to enable ANAVI Infrared pHAT infrared receiver and transmitter on **Raspbian** and to use LIRC.
+ANAVI Infrared pHAT has a built-in infrared receiver and transmitter. [LIRC](http://www.lirc.org/) (Linux Infrared Remote Control) is a popular open source application for sending and receiving data over infrared on GNU/Linux distributions. This chapter provides guidelines on how to enable ANAVI Infrared pHAT infrared receiver and transmitter on **Raspbian** and to use LIRC.
 
-In 2019 lirc_rpi, the Linux kernel module provided with Raspbian before, was replaced with gpio-ir and gpio-ir-tx. This tutorial is updated for Raspbian Buster. If you need to setup ANAVI Infrared pHAT on an older version of Raspbian, for example from 2018-04-18, please [have a look at the **old** user's manual](http://anavi.technology/files/anavi-infrared-phat-2018.pdf).
+In 2019 lirc_rpi, the Linux kernel module provided with Raspbian before, was replaced with gpio-ir and gpio-ir-tx. This tutorial is updated for Raspberry Pi OS based on Debian Trixie. If you need to set up ANAVI Infrared pHAT on an older version of Raspbian, for example from 2018-04-18, please [have a look at the **old** user's manual](http://anavi.technology/files/anavi-infrared-phat-2018.pdf).
 
 ## Setting up LIRC
 
-Perform the steps below to install LIRC, to enable the infrared receiver and transmitter on ANAVI Infrared pHAT:
+Perform the steps below to install LIRC and enable the infrared receiver and transmitter on ANAVI Infrared pHAT:
 
 * Install LIRC:
 
@@ -392,9 +397,9 @@ driver          = default
 device          = /dev/lirc1
 ```
 
-**NOTE:** Device **/dev/lirc1** is the receiver and device **/dev/lirc0** is the transmitter. Initially **/dev/lirc1** is used to scan a remote control. After that the configuration has to be updated to **/dev/lirc0** and LIRC daemon must be restated with `sudo systemctl restart lircd` in order to send infrared commands.
+**NOTE:** Device **/dev/lirc1** is the receiver and device **/dev/lirc0** is the transmitter. Initially **/dev/lirc1** is used to scan a remote control. After that the configuration has to be updated to **/dev/lirc0** and LIRC daemon must be restarted with `sudo systemctl restart lircd` in order to send infrared commands.
 
-* Edit */boot/config.txt* (with sudo or as root) and configure kernel extensions by adding the following line to the end of the file:
+* Edit */boot/firmware/config.txt* (*/boot/config.txt* on releases older than Bookworm) with sudo or as root and configure kernel extensions by adding the following line to the end of the file:
 
 ```
 dtoverlay=gpio-ir,gpio_pin=18
@@ -417,13 +422,13 @@ Follow the steps below to verify that the IR receiver is working as expected:
 sudo systemctl stop lircd
 ```
 
-* Start outputting raw data from the IR receiver
+* Start outputting raw data from the IR receiver:
 
 ```
 mode2 -d /dev/lirc1
 ```
 
-* Point a remote control at the IR receiver on ANAVI Infrared pHAT and press its buttons. If the IR receiver is configured successfully you will see similar output:
+* Point a remote control at the IR receiver on ANAVI Infrared pHAT and press its buttons. If the IR receiver is configured successfully you will see output similar to this:
 
 ```
 space 3662230
@@ -440,9 +445,9 @@ pulse 1204
 
 ## Using IR LED
 
-Follow the steps below to create LIRC configuration file and test the infrared transmitter:
+Follow the steps below to create a LIRC configuration file and test the infrared transmitter:
 
-* Stop LIRC systemd service
+* Stop LIRC systemd service:
 
 ```
 sudo systemctl stop lircd
@@ -454,7 +459,7 @@ sudo systemctl stop lircd
 irrecord --list-namespace
 ```
 
-* Type in the following command to create new LIRC control configuration file and follow the on screen instructions to scan a remote control:
+* Type in the following command to create a new LIRC control configuration file and follow the on-screen instructions to scan a remote control:
 
 ```
 irrecord -d /dev/lirc1 ~/lircd.conf
@@ -549,7 +554,7 @@ sudo mv /etc/lirc/lircd.conf /etc/lirc/lircd-backup.conf
 
 * Load the new configuration file, for example:
 
-**NOTE: The name of configuration depends on the selected name of remote. Please adapt the command below depending on your name of remote!**
+**NOTE: The name of the configuration file depends on the selected name of the remote. Please adapt the command below depending on the name of your remote!**
 
 ```
 sudo mv hifi.lircd.conf /etc/lirc/lircd.conf
@@ -572,15 +577,15 @@ sudo systemctl start lircd
 
 * List all saved keys, for example:
 
-**NOTE: Please adapt the command below depending on your name of remote!**
+**NOTE: Please adapt the command below depending on the name of your remote!**
 
 ```
 irsend LIST hifi ""
 ```
 
-* * Test the configuration file by sending recorded IR command, for example POWER (please note the exact command may vary for different LIRC configuration files, IR devices and IR remote controls):
+* Test the configuration file by sending a recorded IR command, for example POWER (please note the exact command may vary for different LIRC configuration files, IR devices and IR remote controls):
 
-**NOTE: Please adapt the command below depending on your name of remote!**
+**NOTE: Please adapt the command below depending on the name of your remote!**
 
 ```
 irsend SEND_ONCE hifi KEY_POWER
@@ -596,7 +601,7 @@ irsend send_once hifi KEY_POWER KEY_POWER KEY_POWER
 
 Device Tree (DT) in Linux is a description of the hardware in a system. The DT overlay adds a number of optional elements.
 
-The EEPROM of ANAVI Infrared pHAT contains DT overlay with description of the peripheral devices on the HAT. After adding Anavi to your Raspberry Pi and booting it you  should have some new filesystem nodes at */proc/device-tree/hat*:
+The EEPROM of ANAVI Infrared pHAT contains a DT overlay with description of the peripheral devices on the HAT. After adding ANAVI Infrared pHAT to your Raspberry Pi and booting it you should have some new filesystem nodes at */proc/device-tree/hat*:
 
 ```
 pi@raspberrypi:~ $ ls -l /proc/device-tree/hat/
@@ -619,13 +624,13 @@ pi@raspberrypi:~ $ cat /proc/device-tree/hat/vendor
 ANAVI
 ```
 
-More information about device trees, overlays and parameters are available at [the official Raspberry Pi documentation](https://www.raspberrypi.org/documentation/configuration/device-tree.md).
+More information about device trees, overlays and parameters is available at [the official Raspberry Pi documentation](https://www.raspberrypi.org/documentation/configuration/device-tree.md).
 
 ---
 
 # CHAPTER 4: ANAVI IoT GNU/Linux Distribution
 
-Anavi IoT GNU/Linux distribution is still *under construction*. It is built using the **Yocto Project** and **OpenEmbedded** and features daemon that sends data from the sensors and receives messages through the lightweight machine-to-machine communication protocol **MQTT**. There is also a responsive HTML5 web interface developed with jQuery Mobile and **Node.js** API. For more details visit:
+Anavi IoT GNU/Linux distribution is still *under construction*. It is built using the **Yocto Project** and **OpenEmbedded** and features a daemon that sends data from the sensors and receives messages through the lightweight machine-to-machine communication protocol **MQTT**. There is also a responsive HTML5 web interface developed with jQuery Mobile and **Node.js** API. For more details visit:
 
 * [anaviflexd](https://github.com/AnaviTechnology/anaviflexd)
 * [meta-anavi](https://github.com/AnaviTechnology/meta-anavi)
@@ -650,7 +655,7 @@ The components of ANAVI Infrared pHAT utilize the following pins on Raspberry Pi
 
 ## I2C
 
-The sensors that can be connected to ANAVI Infrared pHAT communicate with a host microcontroller via a communications standard called **I2C** (Inter-Integrated-Circut). I2C uses two wires, labelled SDA (Serial Data) and SCL (Serial Clock). To function properly, I2C requires a pullup resistor on each of those lines therefore ANAVI Infrared pHAT includes two 4.7kohm resistors labelled as R6 and R7. If for one reason or another you need to disable the I2C pullup resistors remove R6 and R7.
+The sensors that can be connected to ANAVI Infrared pHAT communicate with a host microcontroller via a communications standard called **I2C** (Inter-Integrated Circuit). I2C uses two wires, labelled SDA (Serial Data) and SCL (Serial Clock). To function properly, I2C requires a pullup resistor on each of those lines, therefore ANAVI Infrared pHAT includes two 4.7kohm resistors labelled as R6 and R7. If for one reason or another you need to disable the I2C pullup resistors remove R6 and R7.
 
 ---
 
@@ -662,7 +667,7 @@ Yes, you can use ANAVI Infrared pHAT with other GNU/Linux distributions and even
 
 #### May I use other I2C sensors with ANAVI Infrared pHAT?
 
-Yes, you can use other I2C sensors with ANAVI Infrared pHAT but you should take care for their drivers and software support.
+Yes, you can use other I2C sensors with ANAVI Infrared pHAT but you should take care of their drivers and software support.
 
 #### May I use non-I2C sensors with ANAVI Infrared pHAT?
 
@@ -674,7 +679,7 @@ Yes, you may install popular open source software for home automation on your Ra
 
 #### Is ANAVI Infrared pHAT software free and open source?
 
-Yes, the official ANAVI Infrared pHAT software is free and open source. The examples are available under MIT license and the rest is available under GPLv3. Please contact us if you are working on a commercial product and you would like to use the software under alternative commercial license.
+Yes, the official ANAVI Infrared pHAT software is free and open source. The examples are available under the MIT license and the rest is available under GPLv3. Please contact us if you are working on a commercial product and you would like to use the software under an alternative commercial license.
 
 ---
 
@@ -689,6 +694,7 @@ Yes, the official ANAVI Infrared pHAT software is free and open source. The exam
 | 08 July 2019      | Update for Raspbian Buster  | All             | Leon Anavi      |
 | 09 December 2022  | Update for LIRC 0.10.1-6.3  | All             | Leon Anavi      |
 | 18 July 2024      | Add BMP180 Python example   | All             | Leon Anavi      |
+| 27 December 2026  | Fix typos                   | All             | Leon Anavi      |
 
 ## ANAVI Infrared pHAT Revisions
 
