@@ -3,9 +3,9 @@ fontfamily: dejavu
 header-includes:
   - \exhyphenpenalty=10000
   - \hyphenpenalty=10000
-  - \hypersetup{colorlinks=false,
+  - \AtBeginDocument{\hypersetup{colorlinks=false,
             allbordercolors={0 0 0},
-            pdfborderstyle={/S/U/W 1}}
+            pdfborderstyle={/S/U/W 1}}}
 ---
 
 # ANAVI Gardening uHAT
@@ -24,7 +24,7 @@ barometric pressure, and light. No soldering is required. Getting started is eas
 ![ANAVI Gardening uHAT with sensors](images/anavi-gardening-uhat-sensors.jpg?raw=true "ANAVI Gardening uHAT with sensors")
 
 * Slots for up to two capacitive soil moisture sensors
-* Slot for waterproof temperature sensor
+* Slot for a waterproof temperature sensor
 * Slots for up to two plug-and-play I2C sensors
 * UART pins for serial communication
 * GPIO pins for controlling irrigation systems and peripherals
@@ -35,11 +35,11 @@ barometric pressure, and light. No soldering is required. Getting started is eas
 
 \pagebreak
 
-Each kit contains two capacitive soil moisture sensors operating at 5V with analog output in the range 0 ~ 3V and made of corrosion resistant material.
+Each kit contains two capacitive soil moisture sensors operating at 5V with analog output in the range 0 ~ 3V and made of corrosion-resistant material.
 
 ![Capacitive Soil Moisture Sensor](images/anavi-gardening-uhat-capacitive-soil-moisture-sensor.jpg?raw=true "Capacitive Soil Moisture Sensor")
 
-ANAVI Gardening uHAT follows Raspberry Pi Foundation [HAT and uHAT design guides and requirements](https://github.com/raspberrypi/hats). ANAVI Gardening uHAT dimensions are 65x30mm with 3mm radius corners and 4 M2.5 mounting holes.
+ANAVI Gardening uHAT follows the Raspberry Pi Foundation [HAT and uHAT design guides and requirements](https://github.com/raspberrypi/hats). ANAVI Gardening uHAT dimensions are 65x30mm with 3mm radius corners and 4 M2.5 mounting holes.
 
 ANAVI Gardening uHAT is made in Plovdiv, Bulgaria, EU by [ANAVI Technology Ltd](https://anavi.technology/).
 
@@ -47,11 +47,11 @@ ANAVI Gardening uHAT is made in Plovdiv, Bulgaria, EU by [ANAVI Technology Ltd](
 
 ## **Compatibility:**
 
-ANAVI Gardening uHAT works with any Raspberry Pi single board computer model and version with 40-pin header, including Raspberry Pi 4 and Raspberry Pi 0 W.
+ANAVI Gardening uHAT works with any Raspberry Pi single-board computer model and version with a 40-pin header, including Raspberry Pi 4 and Raspberry Pi Zero W.
 
 ![ANAVI Gardening uHAT for Raspberry Pi](images/anavi-gardening-uhat-sensors.jpg?raw=true "ANAVI Gardening uHAT for Raspberry Pi")
 
-ANAVI Gardening uHAT officially supports the following sensor modules with:
+ANAVI Gardening uHAT officially supports the following sensor modules:
 
 * Capacitive soil moisture sensors
 * Waterproof DS18B20 temperature sensor
@@ -76,7 +76,9 @@ ANAVI Gardening uHAT is available in three do-it-yourself kits.
 | **Waterproof temperature sensor**    | No           | No           | Yes           |
 | **USB to serial debug cable**        | No           | No           | Yes           |
 
-#### ANAVI Gardening uHAT Stater Kit (CS-ANAVI-GRDN-1)
+\pagebreak
+
+#### ANAVI Gardening uHAT Starter Kit (CS-ANAVI-GRDN-1)
 
 ![ANAVI Gardening uHAT Starter Kit](images/anavi-gardening-uhat-starter.jpg?raw=true "ANAVI Gardening uHAT Starter Kit")
 
@@ -88,7 +90,7 @@ The perfect kit to get started with gardening. Includes one ANAVI Gardening uHAT
 
 ![ANAVI Gardening uHAT Advanced Kit](images/anavi-gardening-uhat-advanced.jpg?raw=true "ANAVI Gardening uHAT Advanced Kit")
 
-Take your gardening skills to next level. Includes one ANAVI Gardening uHAT, two capacitive soil moisture sensors (2), I2C sensor for light (1), I2C sensor for temperature and humidity (1).
+Take your gardening skills to the next level. Includes one ANAVI Gardening uHAT, two capacitive soil moisture sensors (2), I2C sensor for light (1), I2C sensor for temperature and humidity (1).
 
 \pagebreak
 
@@ -104,7 +106,7 @@ Everything a developer needs to master gardening! Includes one ANAVI Gardening u
 
 ANAVI Gardening uHAT [schematics are available at GitHub](https://github.com/AnaviTechnology/anavi-gardening). It utilizes the following pins on Raspberry Pi:
 
-| Feature             | Raspberry Pins                  |
+| Feature             | Raspberry Pi Pins               |
 | ------------------- |:------------------------------- |
 | LED D1              | GPIO22                          |
 | LED D2              | GPIO23                          |
@@ -117,6 +119,6 @@ ANAVI Gardening uHAT [schematics are available at GitHub](https://github.com/Ana
 ## Resources
 
 * [KiCad board schematics](https://github.com/AnaviTechnology/anavi-gardening)
-* [Documentation](https://github.com/AnaviTechnology/anavi-docs/anavi-gardening-uhat)
+* [Documentation](https://github.com/AnaviTechnology/anavi-docs/tree/main/anavi-gardening-uhat)
 * [Software](https://github.com/AnaviTechnology/anavi-examples/tree/master/anavi-gardening-uhat)
 * For more information visit [https://anavi.technology/](https://anavi.technology/)
