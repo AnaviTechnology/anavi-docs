@@ -295,8 +295,8 @@ Microchip MCP3002 is a 10-bit resolution, dual-channel ADC with SPI hardware bus
 Make sure **SPI** has been enabled. Python3 script for reading data from a couple of capacitive soil moisture sensors through Microchip MCP3002 ADC is available at the anavi-examples repository on GitHub. The script relies on the popular Python libraries spidev and RPi.GPIO. Open a terminal and run the following commands to run the script from `anavi-examples`:
 
 ```
-cd ~/anavi-examples/anavi-gardening-uhat/soil-moistore-sensors/python/
-python3 soil-moistore-sensors.py
+cd ~/anavi-examples/anavi-gardening-uhat/soil-moisture-sensors/python/
+python3 soil-moisture-sensors.py
 ```
 
 #### Waterproof DS18B20 Temperature Sensor
