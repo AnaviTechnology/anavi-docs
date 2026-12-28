@@ -6,7 +6,7 @@
 
 # DISCLAIMER
 
-Raspberry Pi and the Raspberry Pi logo are registered trademarks of the Raspberry Pi Foundation. ANAVI, the ANAVI logo and combinations thereof, are registered trademarks of Leon Anavi. Other product names may be trademarks of others and the rights belong to their respective owners.
+Raspberry Pi and the Raspberry Pi logo are registered trademarks of the Raspberry Pi Foundation. ANAVI, the ANAVI logo and combinations thereof are registered trademarks of Leon Anavi. Other product names may be trademarks of others and the rights belong to their respective owners.
 
 The information in this document is provided in connection with Anavi products. No license, express or implied or otherwise, to any intellectual property right is granted by this document or in connection with the sale of Anavi products.
 
@@ -18,7 +18,7 @@ The software examples are released under MIT and the rest of the software is ava
 
 It is possible that the pictures in this manual differ from the latest revision of the board.
 
-The product described in this document is subject to continuous development and improvements. All particulars of the product and its use contained in this document are given by Anavi in good faith. However all warranties implied or expressed including but not limited to implied warranties of merchantability or fitness for purpose are excluded. This document is intended only to assist the reader in the use of the product. Anavi shall not be liable for any loss or damage arising from the use of any information in this document or any error or omission in such information or any incorrect use of the product.
+The product described in this document is subject to continuous development and improvements. All particulars of the product and its use contained in this document are given by Anavi in good faith. However, all warranties implied or expressed including but not limited to implied warranties of merchantability or fitness for purpose are excluded. This document is intended only to assist the reader in the use of the product. Anavi shall not be liable for any loss or damage arising from the use of any information in this document or any error or omission in such information or any incorrect use of the product.
 
 This evaluation board/kit is intended for use for engineering development, demonstration, or evaluation purposes only and is not considered by Anavi to be a finished end-product fit for general consumer use. People handling the product must have electronics training and observe good engineering practice standards. As such, the goods being provided are not intended to be complete in terms of required design-, marketing-, and/or manufacturing-related protective considerations, including product safety and environmental measures typically found in end products that incorporate such semiconductor components or circuit boards.
 
@@ -52,17 +52,21 @@ ANAVI Gardening uHAT Raspberry Pi HAT includes:
 
 ANAVI Gardening uHAT is compatible with the following Raspberry Pi versions and models:
 
+* [Raspberry Pi 5](https://www.raspberrypi.com/products/raspberry-pi-5/)
+* [Raspberry Pi 500](https://www.raspberrypi.com/products/raspberry-pi-500/)
 * [Raspberry Pi 400](https://www.raspberrypi.com/products/raspberry-pi-400/)
 * [Raspberry Pi 4 Model B](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/)
+* [Raspberry Pi 3 Model A+](https://www.raspberrypi.com/products/raspberry-pi-3-model-a-plus/)
+* [Raspberry Pi 3 Model B+](https://www.raspberrypi.com/products/raspberry-pi-3-model-b-plus/)
 * [Raspberry Pi 3 Model B](https://www.raspberrypi.com/products/raspberry-pi-3-model-b/)
 * [Raspberry Pi 2 Model B](https://www.raspberrypi.com/products/raspberry-pi-2-model-b/)
-* [Raspberry Pi Zero](https://www.raspberrypi.com/products/raspberry-pi-zero-w/)
+* [Raspberry Pi Zero](https://www.raspberrypi.com/products/raspberry-pi-zero/)
 * [Raspberry Pi Zero W](https://www.raspberrypi.com/products/raspberry-pi-zero-w/)
 * [Raspberry Pi Zero 2 W](https://www.raspberrypi.com/products/raspberry-pi-zero-2-w/)
-* [Raspberry Pi Model B+](https://www.raspberrypi.com/products/model-b-plus/)
-* [Raspberry Pi Model A+](https://www.raspberrypi.com/products/model-a-plus/)
+* [Raspberry Pi Model B+](https://www.raspberrypi.com/products/raspberry-pi-1-model-b-plus/)
+* [Raspberry Pi Model A+](https://www.raspberrypi.com/products/raspberry-pi-1-model-a-plus/)
 
-ANAVI Gardening uHAT is **NOT** compatible with the earlier 26-pin models of Raspberry Pi 1 Model B & A's.
+ANAVI Gardening uHAT is **NOT** compatible with the earlier 26-pin models of Raspberry Pi 1 Model B & A.
 
 ## Target Market
 
@@ -93,13 +97,13 @@ ANAVI Gardening uHAT is shipped in a protective antistatic bag. The HAT as well 
 
 ## Requirements
 
-In order to setup ANAVI Gardening uHAT the following items are required:
+In order to set up ANAVI Gardening uHAT the following items are required:
 
 * Compatible Raspberry Pi
 * microSD card with compatible image
 * USB power supply
 
-Additionally you may attach USB mouse, keyboard, HDMI monitor or addition peripheral devices to your Raspberry Pi. It is recommended to use 2.5A (2500mA) power supply.
+Additionally you may attach USB mouse, keyboard, HDMI monitor or additional peripheral devices to your Raspberry Pi. It is recommended to use a 2.5A (2500mA) power supply.
 
 ## Supported Peripherals
 
@@ -117,9 +121,9 @@ You may also attach any other I2C sensors but you will have to take care of thei
 
 #### Temperature Sensor
 
-BMP180 is I2C sensor capable of measuring both temperature and barometric pressure.
+BMP180 is an I2C sensor capable of measuring both temperature and barometric pressure.
 
-Using 4 Dupont jumper wires connect BMP180 to one of the 3 I2C slots on ANAVI Gardening uHAT as follows:
+Using 4 Dupont jumper wires connect BMP180 to one of the 2 I2C slots on ANAVI Gardening uHAT as follows:
 
 | BMP180   | ANAVI Gardening uHAT |
 | -------- |:-------------- |
@@ -130,9 +134,9 @@ Using 4 Dupont jumper wires connect BMP180 to one of the 3 I2C slots on ANAVI Ga
 
 #### Humidity Sensor
 
-HTU21 (SHT21) is I2C sensor capable of measuring both humidity and temperature.
+HTU21 (SHT21) is an I2C sensor capable of measuring both humidity and temperature.
 
-Using 4 Dupont jumper wires connect HTU21 to one of the 3 I2C slots on ANAVI Gardening uHAT as follows:
+Using 4 Dupont jumper wires connect HTU21 to one of the 2 I2C slots on ANAVI Gardening uHAT as follows:
 
 | HTU21    | ANAVI Gardening uHAT |
 | -------- |:-------------- |
@@ -145,7 +149,7 @@ Using 4 Dupont jumper wires connect HTU21 to one of the 3 I2C slots on ANAVI Gar
 
 BH1750 is a light sensor.
 
-Using 4 Dupont jumper wires connect BH1750 to one of the 3 I2C slots on ANAVI Gardening uHAT as follows:
+Using 4 Dupont jumper wires connect BH1750 to one of the 2 I2C slots on ANAVI Gardening uHAT as follows:
 
 | BH1750   | ANAVI Gardening uHAT |
 | -------- |:-------------- |
@@ -158,16 +162,16 @@ Using 4 Dupont jumper wires connect BH1750 to one of the 3 I2C slots on ANAVI Ga
 
 You can assemble ANAVI Gardening uHAT and mount it on your Raspberry Pi with your bare hands following the steps below:
 
-* Ensure that you Raspberry Pi is compatible with ANAVI Gardening uHAT.
+* Ensure that your Raspberry Pi is compatible with ANAVI Gardening uHAT.
 * Power off your Raspberry Pi.
-* Gently mount ANAVI Gardening uHAT on the 40 pin header of your Raspberry Pi.
+* Gently mount ANAVI Gardening uHAT on the 40-pin header of your Raspberry Pi.
 * Add sensors to your ANAVI Gardening uHAT.
 * Optionally, you may also mount two or four brass M2.5 standoffs to keep your Pi HAT snug on your Raspberry Pi while also keeping the two boards separated.
 * That's all, now you are ready to go!
 
 ## Powering ANAVI Gardening uHAT
 
-ANAVI Gardening uHAT is Raspberry Pi HAT therefore it is powered through Raspberry Pi. It is recommended to use the [official Raspberry Pi Power Supply](https://www.raspberrypi.org/products/universal-power-supply/) or another 2.5A USB power supply from reputable retailer.
+ANAVI Gardening uHAT is a Raspberry Pi HAT, therefore it is powered through the Raspberry Pi. It is recommended to use the [official Raspberry Pi Power Supply](https://www.raspberrypi.org/products/universal-power-supply/) or another 2.5A USB power supply from a reputable retailer.
 
 ---
 
@@ -175,7 +179,7 @@ ANAVI Gardening uHAT is Raspberry Pi HAT therefore it is powered through Raspber
 
 ## Installation
 
-In order to work correctly, ANAVI Gardening uHAT requires an up-to-date kernel, I2C to be enabled, and a few libraries to get started. After booting microSD card with **Raspberry Pi OS** (previously known as Raspbian), open a terminal and follow the steps below:
+In order to work correctly, ANAVI Gardening uHAT requires an up-to-date kernel, I2C to be enabled, and a few libraries to get started. After booting the microSD card with **Raspberry Pi OS** (previously known as Raspbian), open a terminal and follow the steps below:
 
 * Ensure your APT package list is up-to-date:
 
@@ -183,7 +187,7 @@ In order to work correctly, ANAVI Gardening uHAT requires an up-to-date kernel, 
 sudo apt update
 ```
 
-* Install additional applications, libraries and other tools needed by ANAVI Gardening uHAT
+* Install additional applications, libraries and other tools needed by ANAVI Gardening uHAT:
 
 ```
 sudo apt install -y git i2c-tools vim
@@ -191,80 +195,84 @@ sudo apt install -y git i2c-tools vim
 
 ### Enable I2C
 
-Follow the steps below to enable I2C which is required by the sensors for ANAVI Gardening uHAT.
+Follow the steps below to enable I2C which is required by the sensors for ANAVI Gardening uHAT:
 
-* Open a terminal or login remotely via SSH to your Raspberry Pi and type in the following command:
+* Open a terminal or log in remotely via SSH to your Raspberry Pi and type in the following command:
 
 ```
 sudo raspi-config
 ```
 
-* Select **Interfacing Options > I2C** and enable it.
+* Select **Interface Options > I2C** and enable it.
 
 * Reboot the board.
 
 ### Enable SPI
 
-Follow the steps below to enable SPI which is required by the capacitive soil moisture sensors for ANAVI Gardening uHAT.
+Follow the steps below to enable SPI which is required by the capacitive soil moisture sensors for ANAVI Gardening uHAT:
 
-* Open a terminal or login remotely via SSH to your Raspberry Pi and type in the following command:
+* Open a terminal or log in remotely via SSH to your Raspberry Pi and type in the following command:
 
 ```
 sudo raspi-config
 ```
 
-* Select **Interfacing Options > SPI** and enable it.
+* Select **Interface Options > SPI** and enable it.
 
 * Reboot the board.
 
 ### Enable 1-Wire
 
-Follow the steps below to enable 1-Wire which is required by the waterproof temperature sensor for ANAVI Gardening uHAT.
+Follow the steps below to enable 1-Wire which is required by the waterproof temperature sensor for ANAVI Gardening uHAT:
 
-* Open a terminal or login remotely via SSH to your Raspberry Pi and type in the following command:
+* Open a terminal or log in remotely via SSH to your Raspberry Pi and type in the following command:
 
 ```
 sudo raspi-config
 ```
 
-* Select **Interfacing Options > 1-Wire** and enable it.
+* Select **Interface Options > 1-Wire** and enable it.
 
 * Reboot the board.
 
 ### Serial Debugging
 
-Follow the steps below to enable serial debugging through USB to serial cable:
+Follow the steps below to enable serial debugging through a USB to serial cable:
 
-* Open a terminal or login remotely via SSH to your Raspberry Pi and type in the following command:
+* Open a terminal or log in remotely via SSH to your Raspberry Pi and type in the following command:
 
 ```
 sudo raspi-config
 ```
 
-* Select **Interfacing Options > Serial** and enable it.
+* Select **Interface Options > Serial Port** and enable it.
 
 * Reboot the board.
 
-* Plug the USB to serial cable and connect your Raspberry Pi to your PC. The **RX** line of the cable should go to **TX** line of **UART** on ANAVI Gardening uHAT. The **TX** line of the cable should go to the **RX** line of **UART** on ANAVI Gardening uHAT. The **GND** wire should go to the **GND** line of **UART** on ANAVI Gardening uHAT.
+* Plug the USB to serial cable and connect your Raspberry Pi to your PC. The **RX** line of the cable should go to the **TX** line of **UART** on ANAVI Gardening uHAT. The **TX** line of the cable should go to the **RX** line of **UART** on ANAVI Gardening uHAT. The **GND** wire should go to the **GND** line of **UART** on ANAVI Gardening uHAT.
 
-* Type in the following command on your computer if you are using GNU/Linux distribution to access ANAVI Gardening uHAT. Alternatively if your OS is Microsoft Windows use [putty](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html).
+* Type in the following command on your computer if you are using a GNU/Linux distribution to access ANAVI Gardening uHAT. Alternatively if your OS is Microsoft Windows use [putty](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html).
 
-The recommended USB to UART serial modules for ANAVI Gardening uHAT are any with CP2102 or [Olimex USB-Serial-Cable-F](https://www.olimex.com/Products/Components/Cables/USB-Serial-Cable/USB-Serial-Cable-F/). All developer kits include CP2102 which out of the box on GNU/Linux distributions. Drivers for MS Windows and Mac OS X are [available at silabs.com](https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers).
+```
+sudo screen /dev/ttyUSB0 115200
+```
+
+The recommended USB to UART serial modules for ANAVI Gardening uHAT are any with CP2102 or [Olimex USB-Serial-Cable-F](https://www.olimex.com/Products/Components/Cables/USB-Serial-Cable/USB-Serial-Cable-F/). All developer kits include CP2102 which works out of the box on GNU/Linux distributions. Drivers for MS Windows and Mac OS X are [available at silabs.com](https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers).
 
 ## Examples
 
-Sample applications written in Python and the C programming language are provided for ANAVI Gardening uHAT under MIT license in GitHub. All examples have been tested on **Raspberry Pi OS** (previously known as Raspbian).
+Sample applications written in Python and the C programming language are provided for ANAVI Gardening uHAT under the MIT license on GitHub. All examples have been tested on **Raspberry Pi OS** (previously known as Raspbian).
 
-Open a terminal and execute the follow the steps by step instructions to install all dependencies and to get the source code:
+Open a terminal and follow the step-by-step instructions to install all dependencies and to get the source code:
 
 * Install dependencies:
 
 ```
 sudo apt update
-sudo apt install -y git vim libi2c-dev python3 python3-dev python3-pip python3-smbus i2c-tools
+sudo apt install -y git vim libi2c-dev python3 python3-dev python3-pip python3-smbus python3-spidev i2c-tools
 ```
 
-* Download the examples for ANAVI Gardening uHAT
+* Download the examples for ANAVI Gardening uHAT:
 
 ```
 cd ~
@@ -278,13 +286,13 @@ It is mandatory to enable **SPI**, **1-Wire** and **I2C** to use all of the sens
 
 #### Capacitive Soil Moisture Sensors
 
-Capacitive Soil Moisture Sensor v1.2 and v2.0 measures the volumetric content of water inside the soil and retrieves the moisture level by capacitive sensing rather than resistive sensing like other sensors. The benefit of using a capacitive soil moisture sensor is the lack of corrosion and longer lifespan.
+Capacitive Soil Moisture Sensor v1.2 and v2.0 measure the volumetric content of water inside the soil and retrieve the moisture level by capacitive sensing rather than resistive sensing like other sensors. The benefit of using a capacitive soil moisture sensor is the lack of corrosion and longer lifespan.
 
-nlike Raspberry Pi Pico, the recently released microcontroller, all versions and models of the Raspberry Pi single-board computers do not include an analog-to-digital converter (ADC). ANAVI Gardening uHAT adds Microchip MCP3002 to your Raspberry Pi.
+Unlike the Raspberry Pi Pico microcontroller, all versions and models of the Raspberry Pi single-board computers do not include an analog-to-digital converter (ADC). ANAVI Gardening uHAT adds Microchip MCP3002 to your Raspberry Pi.
 
-Microchip MCP3002 is a 10-bit resolution, dual channel ADC with SPI hardware bus. It can be connected to any Raspberry Pi single board computer version and model, including Raspberry Pi 4 and Raspberry Pi 0. However, this tutorial is not for Raspberry Pi Pico microcontroller. For more details about the wiring of Microchip MCP3002 a Raspberry Pi single-board computer have a look at [this tutorial](https://www.anavi.org/article/238/).
+Microchip MCP3002 is a 10-bit resolution, dual-channel ADC with SPI hardware bus. It can be connected to any Raspberry Pi single-board computer version and model, including Raspberry Pi 4 and Raspberry Pi Zero. However, this tutorial is not for the Raspberry Pi Pico microcontroller. For more details about the wiring of Microchip MCP3002 to a Raspberry Pi single-board computer have a look at [this tutorial](https://www.anavi.org/article/238/).
 
-Make sure **SPI** has been enabled. Python3 script for reading data from a couple of capacitive soil moisture sensors through Microchip MCP3002 ADC is available at the anavi-examples repository in GitHub. The script relies on popular Python libraries spidev and RPi.GPIO. Open a terminal and run the following commands torun the script from `anavi-examples`:
+Make sure **SPI** has been enabled. Python3 script for reading data from a couple of capacitive soil moisture sensors through Microchip MCP3002 ADC is available at the anavi-examples repository on GitHub. The script relies on the popular Python libraries spidev and RPi.GPIO. Open a terminal and run the following commands to run the script from `anavi-examples`:
 
 ```
 cd ~/anavi-examples/anavi-gardening-uhat/soil-moistore-sensors/python/
@@ -305,7 +313,7 @@ cat /sys/bus/w1/devices/*/w1_slave
 
 Follow the steps below to use the BMP180 I2C temperature and barometric pressure sensor with ANAVI Gardening uHAT:
 
-* Connect BMP180 to any of the I2C slots on ANAVI Gardening uHAT using male to female Duport jumper wire.
+* Connect BMP180 to any of the I2C slots on ANAVI Gardening uHAT using male-to-female DuPont jumper wires.
 
 * Type in the following command and verify that the address of the sensor is listed:
 
@@ -328,7 +336,7 @@ pi@raspberrypi:~ $ sudo i2cdetect -y 1
 70: -- -- -- -- -- -- -- 77
 ```
 
-* Run the Python3 script and verify that the output is similar to (the exact values depend on the atmospheric condition):
+* Run the Python3 script and verify that the output is similar to (the exact values depend on the atmospheric conditions):
 
 ```
 cd ~/anavi-examples/sensors/BMP180/python/
@@ -347,7 +355,7 @@ Pressure: 1002hPa
 
 Follow the steps below to use the HTU21D I2C temperature and humidity sensor with ANAVI Gardening uHAT:
 
-* Connect HTU21D to any of the I2C slots on ANAVI Gardening uHAT using male to female Duport jumper wire.
+* Connect HTU21D to any of the I2C slots on ANAVI Gardening uHAT using male-to-female DuPont jumper wires.
 
 * Type in the following command and verify that the address of the sensor is listed:
 
@@ -372,7 +380,7 @@ pi@raspberrypi:~ $ sudo i2cdetect -y 1
 
 ##### C
 
-* Type in the following commands to build and run the sample application that display temperature and humidity:
+* Type in the following commands to build and run the sample application that displays temperature and humidity:
 
 ```
 cd ~/anavi-examples/sensors/HTU21D/c/
@@ -380,7 +388,7 @@ make
 ./HTU21D
 ```
 
-* Verify that the output is similar to (the exact values depend on the atmospheric condition):
+* Verify that the output is similar to (the exact values depend on the atmospheric conditions):
 
 ```
 pi@raspberrypi:~/anavi-examples/sensors/HTU21D/c $ ./HTU21D
@@ -391,7 +399,7 @@ HTU21D Sensor Module
 
 ##### Python
 
-* Run the Python3 script and verify that the output is similar to (the exact values depend on the atmospheric condition):
+* Run the Python3 script and verify that the output is similar to (the exact values depend on the atmospheric conditions):
 
 ```
 cd ~/anavi-examples/sensors/HTU21D/python/
@@ -411,7 +419,7 @@ Humidity: 63.0%
 
 Follow the steps below to use the BH1750 I2C light sensor with ANAVI Gardening uHAT:
 
-* Connect BH1750 to any of the I2C slots on ANAVI Gardening uHAT using male to female Dupont jumper wires.
+* Connect BH1750 to any of the I2C slots on ANAVI Gardening uHAT using male-to-female DuPont jumper wires.
 
 * Type in the following command and verify that the address of the sensor is listed:
 
@@ -437,7 +445,7 @@ pi@raspberrypi:~ $ sudo i2cdetect -y 1
 
 ##### C
 
-* Type in the following commands to build and run the sample application that display luminous emittance:
+* Type in the following commands to build and run the sample application that displays luminous emittance:
 
 ```
 cd ~/anavi-examples/sensors/BH1750/c/
@@ -445,7 +453,7 @@ make
 ./BH1750
 ```
 
-* Verify that the output is similar to (the exact values depend on the atmospheric condition):
+* Verify that the output is similar to (the exact values depend on the atmospheric conditions):
 
 ```
 pi@raspberrypi:~/anavi-examples/sensors/BH1750/c $ ./BH1750
@@ -455,7 +463,7 @@ Light: 392 Lux
 
 ##### Python
 
-* Run the Python3 script and verify that the output is similar to (the exact values depend on the atmospheric condition):
+* Run the Python3 script and verify that the output is similar to (the exact values depend on the atmospheric conditions):
 
 ```
 cd ~/anavi-examples/sensors/BH1750/python/
@@ -474,7 +482,7 @@ Light: 399 Lux
 
 Device Tree (DT) in Linux is a description of the hardware in a system. The DT overlay adds a number of optional elements.
 
-The EEPROM of ANAVI Gardening uHAT contains DT overlay with description of the peripheral devices on the HAT. After adding Anavi to your Raspberry Pi and booting it you  should have some new filesystem nodes at */proc/device-tree/hat*:
+The EEPROM of ANAVI Gardening uHAT contains a DT overlay with description of the peripheral devices on the HAT. After adding ANAVI Gardening uHAT to your Raspberry Pi and booting it you should have some new filesystem nodes at */proc/device-tree/hat*:
 
 ```
 pi@raspberrypi:~ $ ls -l /proc/device-tree/hat/
@@ -497,7 +505,7 @@ pi@raspberrypi:~ $ cat /proc/device-tree/hat/vendor
 ANAVI
 ```
 
-More information about device trees, overlays and parameters are available at [the official Raspberry Pi documentation](https://www.raspberrypi.org/documentation/configuration/device-tree.md).
+More information about device trees, overlays and parameters is available at [the official Raspberry Pi documentation](https://www.raspberrypi.org/documentation/configuration/device-tree.md).
 
 ---
 
@@ -509,6 +517,7 @@ The components of ANAVI Gardening uHAT utilize the following pins on Raspberry P
 
 | Component    | Pins                            |
 | ------------ |:------------------------------- |
+| 1-Wire       | 7                               |
 | I2C          | 3, 5                            |
 | EEPROM       | 27, 28                          |
 | MCP3002      | 19, 21, 23, 24                  |
@@ -518,7 +527,7 @@ The components of ANAVI Gardening uHAT utilize the following pins on Raspberry P
 
 ## I2C
 
-The sensors that can be connected to ANAVI Gardening uHAT communicate with a host microcontroller via a communications standard called **I2C** (Inter-Integrated-Circut). I2C uses two wires, labelled SDA (Serial Data) and SCL (Serial Clock). To function properly, I2C requires a pullup resistor on each of those lines therefore ANAVI Gardening uHAT includes two 4.7kohm resistors labelled as R6 and R7. If for one reason or another you need to disable the I2C pullup resistors remove R6 and R7.
+The sensors that can be connected to ANAVI Gardening uHAT communicate with a host microcontroller via a communications standard called **I2C** (Inter-Integrated-Circuit). I2C uses two wires, labelled SDA (Serial Data) and SCL (Serial Clock). To function properly, I2C requires a pullup resistor on each of those lines, therefore ANAVI Gardening uHAT includes two 4.7kohm resistors labelled as R6 and R7. If for one reason or another you need to disable the I2C pullup resistors remove R6 and R7.
 
 ---
 
@@ -530,7 +539,7 @@ Yes, you can use ANAVI Gardening uHAT with other GNU/Linux distributions and eve
 
 #### May I use other I2C sensors with ANAVI Gardening uHAT?
 
-Yes, you can use other I2C sensors with ANAVI Gardening uHAT but you should take care for their drivers and software support.
+Yes, you can use other I2C sensors with ANAVI Gardening uHAT but you should take care of their drivers and software support.
 
 #### Can I remotely control ANAVI Gardening uHAT from a web browser on my smartphone, tablet, or laptop?
 
@@ -538,7 +547,7 @@ Yes, you may install popular open source software for home automation on your Ra
 
 #### Is ANAVI Gardening uHAT software free and open source?
 
-Yes, the official ANAVI Gardening uHAT software is free and open source. The examples are available under MIT license and the rest is available under GPLv3. Please contact us if you are working on a commercial product and you would like to use the software under alternative commercial license.
+Yes, the official ANAVI Gardening uHAT software is free and open source. The examples are available under the MIT license and the rest is available under GPLv3. Please contact us if you are working on a commercial product and you would like to use the software under an alternative commercial license.
 
 ---
 
@@ -550,6 +559,7 @@ Yes, the official ANAVI Gardening uHAT software is free and open source. The exa
 | ----------------- |:---------------------------:| :---------------| :---------------|
 | 08 February 2022  | Initial manual release      | All             | Leon Anavi      |
 | 08 May      2022  | Update examples             | All             | Leon Anavi      |
+| 28 December 2026  | Fix typos                   | All             | Leon Anavi      |
 
 ## ANAVI Gardening uHAT Revision
 
