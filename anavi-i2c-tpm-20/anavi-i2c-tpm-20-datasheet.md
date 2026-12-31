@@ -6,7 +6,7 @@
 
 ## Overview
 
-**ANAVI I2C TPM 2.0** is an open-source hardware add-on that provides a **Trusted Platform Module (TPM) 2.0** functionality to Raspberry Pi single-board computers via the **I2C** interface. It is designed to deliver hardware-based security, including secure key storage, cryptographic operations, and platform integrity.
+**ANAVI I2C TPM 2.0** is an open-source hardware add-on that provides **Trusted Platform Module (TPM) 2.0** functionality to Raspberry Pi single-board computers via the **I2C** interface. It is designed to deliver hardware-based security, including secure key storage, cryptographic operations, and platform integrity.
 
 The board is built around the **Infineon OPTIGA™ TPM SLB 9673**, a certified TPM 2.0 security controller compliant with modern standards and cryptographic requirements. 
 
@@ -23,7 +23,7 @@ The **OPTIGA™ TPM SLB 9673** is a high-end, standardized TPM 2.0 security cont
 - Available in:
   - Horizontal version ANAVI-I2C-TPM2-H
   - Vertical (90°) version ANAVI-I2C-TPM2-V
-- Supports SPI communication interface
+- Supports I2C communication interface
 - Functions as:
   - Secure key storage
   - Cryptographic processor
@@ -50,7 +50,7 @@ Infineon OPTIGA TPM SLB 9673 used in ANAVI I2C TPM 2.0 is:
 - I2C interface (using clock stretching)
 - Random Number Generator (RNG)
 - Provisioned with 4 Endorsement Keys (EK) and EK certificates
-- 24 PCRs (SHA-1, SHA-256 or SHA384)
+- 24 PCRs (SHA-1, SHA-256 or SHA-384)
 - RSA, ECC, SHA-1, SHA-256, SHA-384, AES-128, AES-192, AES-256
 - Firmware update capability with PQC protection
 
